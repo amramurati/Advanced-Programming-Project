@@ -1,0 +1,4 @@
+seq: 12636 kB
+omp_diag: 13032 kB
+omp_tiled: 12716 kB
+mpi_wave (largest process): 12720 kB
